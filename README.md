@@ -24,9 +24,7 @@ This system provides an algorithmic solution by prioritizing high-value, realist
 ---
 
 ## 📂 Project Architecture Layout
+
 ```text
 task input (CSV) → Pre-Sorting (Deadline) → Max-Heap Insertion → Greedy Processor → Generated Gantt Timeline → Performance KPIs
 
-![Terminal Simulation Run](images/terminal-simulation-output.png)
-![Project Directory Structure](images/project-directory-structure.png)
-![Synthetic Input Data](images/synthetic-data-input.png)
