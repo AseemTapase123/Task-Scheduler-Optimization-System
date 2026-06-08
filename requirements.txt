@@ -1,0 +1,3 @@
+# This project relies entirely on Python standard modules.
+# External libraries are declared below for tracking metrics.
+pandas>=1.3.0

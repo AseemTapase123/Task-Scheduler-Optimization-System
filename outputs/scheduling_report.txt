@@ -1,0 +1,36 @@
+==========================================================================
+                 FINAL OPTIMIZED TASK SCHEDULING REPORT                  
+==========================================================================
+ Total Tasks Analyzed       : 15
+ Successfully Scheduled     : 4
+ Missed/Dropped Deadlines   : 11
+ Net Optimized Profit Gained: $2923
+ Total Financial Penalties  : $5682
+ Profit Efficiency Ratio    : 33.97%
+ Job Success Schedule Rate  : 26.67%
+ Total Resource CPU Time    : 17 Units
+==========================================================================
+
+>>> CHRONOLOGICAL SYSTEM EXECUTION TIMELINE GANTT CHART <<<
+--------------------------------------------------------------------------
+ Task ID    | Time Allocation window    | Duration   | Profit    
+--------------------------------------------------------------------------
+  T008     | [0 -> 4]                  | 4          | $990       
+  T015     | [4 -> 10]                 | 6          | $949       
+  T009     | [10 -> 13]                | 3          | $532       
+  T012     | [13 -> 17]                | 4          | $452       
+--------------------------------------------------------------------------
+
+>>> DROPPED / MISSED DEADLINE TASKS (UNABLE TO SCHEDULE) <<<
+  [X] T002 - Reason: High execution risk / Overdue Deadline (6)
+  [X] T006 - Reason: High execution risk / Overdue Deadline (10)
+  [X] T005 - Reason: High execution risk / Overdue Deadline (12)
+  [X] T003 - Reason: High execution risk / Overdue Deadline (8)
+  [X] T007 - Reason: High execution risk / Overdue Deadline (9)
+  [X] T011 - Reason: High execution risk / Overdue Deadline (4)
+  [X] T014 - Reason: High execution risk / Overdue Deadline (8)
+  [X] T001 - Reason: High execution risk / Overdue Deadline (14)
+  [X] T010 - Reason: High execution risk / Overdue Deadline (7)
+  [X] T004 - Reason: High execution risk / Overdue Deadline (3)
+  [X] T013 - Reason: High execution risk / Overdue Deadline (17)
+==========================================================================
